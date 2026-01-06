@@ -1091,7 +1091,7 @@ return automate(everything);`}</pre>
             className="mt-12 text-center space-y-4"
           >
             <p className="text-gray-500 text-sm">
-              © 2025 fullFaq.dev. Все права защищены 256-битным шифрованием
+              © 2026 fullFaq.dev. Все права защищены 256-битным шифрованием
             </p>
             <p className="text-xs text-gray-600">
               // Работает на чистом кофеине и энтузиазме
